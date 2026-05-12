@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temurbek School</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="static/img/navbar/web-icon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="course.html">
+    <link rel="stylesheet" href="./english.html">
+    <link rel="stylesheet" href="./cefr.html">
+    <link rel="stylesheet" href="./tkt.html">
+    <link rel="stylesheet" href="./multilevel.html">
+    <link rel="stylesheet" href="./rustili.html">
+    <link rel="stylesheet" href="topic.html">
+    <link rel="stylesheet" href="./about.html">
+    <link rel="stylesheet" href="./natijalar.html">
+    <link rel="stylesheet" href="./tadbirlar.html">
+    <link rel="stylesheet" href="./imtihon.html">
+    <link rel="stylesheet" href="./test.html">
+</head>
+<body>
+    <div class="hader">
+        <div id="navbar" class="navbar">
+            <div class="navbar-logo">
+                <a href="https://temurbek-school.vercel.app/"><img width="100px" style="border-radius: 50%;" src="./static/img/navbar/navbar-logo.png" alt=""></a>
+            </div>
+            <div class="navbar-centr">
+                <ul>
+                    <li><a href="#">Asosiy</a></li>
+                    <li><a href="./course.html">Kurslar</a></li>
+                    <li><a href="./natijalar.html">Natijalar</a></li>
+                    <li><a href="./about.html">Biz Haqimizda</a></li>
+                    <li><a href="./tadbirlar.html">Tadbirlar</a></li>
+                    <li><a href="./imtihon.html">Imtihonlar</a></li>
+                </ul>
+            </div>
+            <div class="navbar-left">
+                <ul>
+                    <li><a href="./test.html">Tests</a></li>
+                    <div id="bars" class="bars">
+                        <span></span>
+                    </div>
+                    <li><a href="./login.html">Darsga Yozilish</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="medioNavbar" class="medio-navbar">
+            <div class="navbar-logo">
+                <img width="150px" src="./static/temur_school_logo" alt="">
+            </div>
+            <div class="navbar-centr">
+                <ul>
+                    <li><a href="#">Asosiy</a></li>
+                    <li><a href="./course.html">Kurslar</a></li>
+                    <li><a href="./natijalar.html">Natijalar</a></li>
+                    <li><a href="./about.html">Biz Haqimizda</a></li>
+                    <li><a href="./tadbirlar.html">Tadbirlar</a></li>
+                    <li><a href="./imtihon.html">Imtihonlar</a></li>
+                </ul>
+            </div>
+            <div class="navbar-left">
+                <ul>
+                    <li><a href="./test.html">Testlar</a></li>
+                    <li><a href="./login.html">Darsga Yozilish</a></li>
+                    <li id="close">X</li>
+                </ul>
+            </div>
+        </div>
+        <div class="baner">
+            <div class="baner-img">
+                <div class="baner-img-1">
+                    <img src="./static/img/baner/baner-card1.png" alt="">
+                    <img src="./static/img/baner/text-1.png" alt="">
+                    <div class="square"></div>
+                </div>
+                <div class="baner-img-1">
+                    <img src="./static/img/baner/baner-card2.png" alt="">
+                    <img src="./static/img/baner/text-2.png" alt="">
+                    <div class="square"></div>
+                </div>
+                <div class="baner-img-1">
+                    <img src="./static/img/baner/baner-card3.png" alt="">
+                    <img src="" alt="">
+                    <div class="square"></div>
+                </div>
+                <div class="baner-img-1">
+                    <img src="./static/img/baner/baner-card4.png" alt="">
+                    <img src="./static/img/baner/text-4.png" alt="">
+                    <div class="square"></div>
+                </div>
+            </div>
+            <div class="baner-lable">
+                <div class="baner-lable-1">Bilimga kiritilgan sarmoya eng yaxshi foydani beradi.</div>
+                <div class="baner-lable-2">Benjamin Franklin                </div>
+                <div class="baner-input">
+                    <a href="./course.html" >
+                        <form action="/search">                   
+                            <input name="search" type="text" placeholder="Qaysi til sizga yoqadi">
+                            <input type="submit" class="searchSubmit" value="">
+                    
+                    </form>
+                    </a>
+                </div>
+                <div class="baner-button">
+                    <img src="https://cdn.prod.website-files.com/640021754b75fb0c4b535941/640318fcab04583df51e140d_about-arrowshape.svg" alt="">
+                    <a href="./test.html">Daraja testiga kirish</a>
+                </div>
+            </div>
+            <div class="bac-bottom">
+                <div class="bac-bttom-img"></div>
+            </div>
+        </div>
+    </div>
+    <div class="holydays">
+        <div class="holydays-lable">
+            <div class="holydays-lable-1">Darsdan tashqari</div>
+            <div class="holydays-lable-2">O‘qigan – aql topar, dam olgan – kuch to‘plar.</div>
+        </div>
+        <div class="holydays-in">
+            <div class="holydays-block">
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img  src="./static/img/holyday/1.jpg" alt="">
+                            <div onclick="opnenHolImg2()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img  src="./static/img/holyday/2.jpg" alt="">
+                            <div onclick="opnenHolImg3()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img src="./static/img/holyday/3.jpg" alt="">
+                            <div onclick="opnenHolImg4()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img src="./static/img/holyday/4.jpg" alt="">
+                            <div onclick="opnenHolImg5()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img src="./static/img/holyday/6.jpg" alt="">
+                            <div onclick="opnenHolImg6()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="holydays-block-1">
+                    <div class="in">
+                        <div class="rel">
+                            <img src="./static/img/holyday/7.jpg" alt="">
+                            <div onclick="opnenHolImg7()" class="in-text">To'liq Ekran</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="holydays-img">
+                <div class="in">
+                    <div class="rel">
+                        <img src="./static/img/holyday/5.jpg" alt="">
+                        <div onclick="opnenHolImg1()" class="in-text">To'liq Ekran</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="holImg1" class="holydays-img-1-onclick">
+        <div  class="holydays-img-1-onclick-in firstHolImg1">
+            <img  src="./static/img/holyday/5.jpg" alt="">
+            <div id="closeImg1" class="close" onclick="cl0()">X</div>
+        </div>
+    </div>
+    <div id="holImg2" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/1.jpg" alt="">
+            <div id="closeImg2" class="close"onclick="cl1()">X</div>
+        </div>
+    </div>
+    <div id="holImg3" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/2.jpg" alt="">
+            <div id="closeImg3"onclick="cl2()" class="close">X</div>
+        </div>
+    </div>
+    <div id="holImg4" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/3.jpg" alt="">
+            <div id="closeImg4"onclick="cl3()" class="close">X</div>
+        </div>
+    </div>
+    <div id="holImg5" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/4.jpg" alt="">
+            <div id="closeImg5" class="close"onclick="cl4()">X</div>
+        </div>
+    </div>
+    <div id="holImg6" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/6.jpg" alt="">
+            <div id="closeImg6"onclick="cl5()" class="close">X</div>
+        </div>
+    </div>
+    <div id="holImg7" class="holydays-img-1-onclick">
+        <div class="holydays-img-1-onclick-in">
+            <img  src="./static/img/holyday/7.jpg" alt="">
+            <div id="closeImg5" onclick="cl6()" class="close">X</div>
+        </div>
+    </div>
+    <div id="tech" class="tech">
+        <div class="tech-lable">
+            <div class="tech-lable-icon">
+                <img src="https://cdn.prod.website-files.com/64184874f371bc785f2236eb/641aae28b8c402657a1ed5a7_Icon%20Title.png" alt="">
+            </div>
+            <div class="tech-lable-1">Our Professional Teachers</div>
+            <div class="tech-lable-2">We provide the best service that comes with the best results.</div>
+        </div>
+        <div class="tech-block">
+            <div class="tech-block-top">
+                <div class="tech-block-1">
+                    <div class="block-img">
+                        <div class="block-img-1">
+                            <img src="./static/img/tech/flag-1.png" alt="">
+                        </div>
+                    </div>    
+                    <div class="block-lable">
+                        <a class="block-lable-1" href="">Esther Howard</a>
+                        <div class="block-lable-2">Lorem ipsum dolor sit amet <br> consectetur elit sed do.</div>
+                    </div>
+                    <div class="block-bottom">
+                        <div class="black-bottom-lable-1">Price</div>
+                        <div class="block-bottom-lable-2"><span>$</span>25.00
+                        </div>
+                    </div>  
+                </div>
+                <div class="tech-block-1">
+                    <div class="block-img">
+                        <div class="block-img-1">
+                            <img src="./static/img/tech/flag-2.png" alt="">
+                        </div>
+                    </div>    
+                    <div class="block-lable">
+                        <a class="block-lable-1" href="">Brooklyn Simons</a>
+                        <div class="block-lable-2">Lorem ipsum dolor sit amet <br> consectetur elit sed do.</div>
+                    </div>
+                    <div class="block-bottom">
+                        <div class="black-bottom-lable-1">Price</div>
+                        <div class="block-bottom-lable-2"><span>$</span>25.00
+                        </div>
+                    </div>  
+                </div>
+                <div class="tech-block-1">
+                    <div class="block-img">
+                        <div class="block-img-1">
+                            <img src="./static/img/tech/flag-3.png" alt="">
+                        </div>
+                    </div>    
+                    <div class="block-lable">
+                        <a class="block-lable-1" href="">Savannah Nguyen</a>
+                        <div class="block-lable-2">Lorem ipsum dolor sit amet <br> consectetur elit sed do.</div>
+                    </div>
+                    <div class="block-bottom">
+                        <div class="black-bottom-lable-1">Price</div>
+                        <div class="block-bottom-lable-2"><span>$</span>25.00
+                        </div>
+                    </div>  
+                </div>
+                <div class="tech-block-1">
+                    <div class="block-img">
+                        <div class="block-img-1">
+                            <img src="./static/img/tech/flag-4.png" alt="">
+                        </div>
+                    </div>    
+                    <div class="block-lable">
+                        <a class="block-lable-1" href="">Annette Black</a>
+                        <div class="block-lable-2">Lorem ipsum dolor sit amet <br> consectetur elit sed do.</div>
+                    </div>
+                    <div class="block-bottom">
+                        <div class="black-bottom-lable-1">Price</div>
+                        <div class="block-bottom-lable-2"><span>$</span>25.00
+                        </div>
+                    </div>  
+                </div>
+            </div>
+            <div class="tech-block-bottom">
+                <div  class="tech-block-bottom-img horizontal-swiper">
+                    <div id="secondSwiperImg" onclick="openSecSwiper()" class="swiper-wrapper tech-block-bottom-img-in">
+                        <img src="./static/img/tech/1.jpg" alt="">
+                        <img  src="./static/img/tech/2.jpg" alt="">
+                        <img  src="./static/img/tech/3.jpg" alt="">
+                        <img  src="./static/img/tech/4.jpg" alt="">
+                        <img  src="./static/img/tech/5.jpg" alt="">
+                        <img src="./static/img/tech/6.jpg" alt="">
+                    </div>
+                </div>
+                <div class="tech-block-bottom-lable">
+                    <div class="tech-block-bottom-lable-1">Xush kelibsiz! Bizning darsdan qisqacha</div>
+                    <div class="tech-block-bottom-lable-3" style="color: #fff;">Rasm ustiga bosing va dars qanday muhitda bo'lishini ko'ring</div>
+                    <div class="tech-block-bottom-lable-2">Bu yerda siz ingliz tilini qulay va samarali o‘rganishingiz mumkin.
+                        Bizning darslarimiz oson, tushunarli va qiziqarli tarzda olib boriladi.
+                        Darslarimiz siz uchun qulay va interaktiv shaklda tashkil etilgan.</div>
+                    <a href="" class="tech-block-bottom-button">Biz Haqimizda</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="secondSwiperIn" class="secondSwiper-continer">
+        <div  class="swiper secondSwiper" style="height: 100vh;">
+            <div id="closeSwiper" onclick="closeSecSwiper()"  class="close-swiper">X</div>
+            <div class="swiper-wrapper">
+              <div class="swiper-slide in1">
+                <div class="img">
+                    <img src="./static/img/tech/1.jpg" alt="">
+                    <video controls	 src="./static/img/tech/img1.MOV"></video>
+                </div>
+              </div>
+              <div class="swiper-slide in2">
+                <div class="img">
+                    <img src="./static/img/tech/2.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide in3" >
+                <div class="img">
+                    <img src="./static/img/tech/3.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide in4">
+                <div class="img">
+                    <img src="./static/img/tech/4.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide in5">
+                <div class="img">
+                    <img src="./static/img/tech/5.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide in6">
+                <div class="img">
+                    <img src="./static/img/tech/6.jpg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+    </div>     
+    <div class="trust-part-3">
+        <div class="trust-part-3-in">
+         <div class="trust-part-3-in-blog">
+            <div class="trust-part-3-in-blog-1">
+                <div class="trust-part-3-in-blog-1-number">1</div>
+                <div class="trust-part-3-in-blog-1-lable">
+                    <div class="trust-lable-1">Bilim sifati</div>
+                    <div class="trust-lable-2">7 yilik tajribali o'qituvchilar sizni yuqori natijalarga erishtiradilar</div>
+                </div>
+            </div>
+            <div class="trust-part-3-in-blog-1">
+                <div class="trust-part-3-in-blog-1-number">2</div>
+                <div class="trust-part-3-in-blog-1-lable">
+                    <div class="trust-lable-1">Talim Muhit</div>
+                    <div class="trust-lable-2">Tamil olishingiz uchun eng so'ngi sinalgan usulda dars o'tiladi</div>
+                </div>
+            </div>
+            <div class="trust-part-3-in-blog-1">
+                <div class="trust-part-3-in-blog-1-number">3</div>
+                <div class="trust-part-3-in-blog-1-lable">
+                    <div class="trust-lable-1">Natijalar</div>
+                    <div class="trust-lable-2">Markazimizda 300  dan <br> ortiq  o'quvchilar yuqori natijalarga irishdilar </div>
+                </div>
+            </div>
+            <div class="trust-part-3-in-blog-1">
+                <div class="trust-part-3-in-blog-1-number">4</div>
+                <div class="trust-part-3-in-blog-1-lable">
+                    <div class="trust-lable-1">Bepul sinov darsi:</div>
+                    <div class="trust-lable-2">O'quv markazining dars sifatiga ishonch hosil qilish uchun bepul sinov darsi taklif etilishi. </div>
+                </div>
+             </div>
+         </div>
+         <div class="trust-part-3-in-blog-img">
+            <div class="trust-lable">
+                <div class="trust-in-lable-1">Faktlar</div>
+                <div class="trust-in-lable-2">Nega endi bizni <br> tanlashingiz kerak ?</div>
+                <div class="trust-in-lable-3">Biz sizga muvaffaqiyatga erishishingizda yordam beramiz va sizning har bir qadamingizda qo'llab-quvvatlaymiz. </div>
+                <div class="trust-in-button">
+                    <a href="">Darsga Yozilish</a>
+                </div>
+                </div>
+            </div>
+         </div>
+        </div>
+    </div>
+    <!-- course -->
+     <div id="course" class="course">
+        <div class="coyurse-part-1">
+            <div class="course-lable">
+                <div class="course-lable-1">Kurslarimiz</div>
+                <div class="course-lable-2">Biz taklif qilayotgan til kurslari bilan tanishing. Har bir <br> daraja uchun mos o‘quv dasturlari mavjud.
+            </div>
+        </div>
+        <div class="course-button">
+            <a href="/course.html">Batafsil ko‘rish</a>
+        </div>
+        </div>
+        <div class="course-in">
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">O'rta , Yuqori</div>
+                    <img src="https://cdn.prod.website-files.com/64184874f371bc66ec2236f9/641acc6edb871f7a03e1e95f_English.png" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">IELTS</div>
+                    <div class="course-block-lable-2">Xalqaro Ingliz Tili Test Tizimiga tayyorgarlik kursi.</div>
+                    <div class="course-block-lable-3">1 - 6 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./ietls.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">A <sup>1</sup>,  A <sup>2</sup>, B <sup>1</sup>,  B <sup>2</sup>,  C <sup>1</sup>,  C <sup>2</sup></div>
+                    <img src="https://iplawusa.com/wp-content/uploads/2023/07/unnamed-11.jpg" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">CEFR</div>
+                    <div class="course-block-lable-2">Yevropa Tillari Umumiy Tavsifiga moslashtirilgan kurs.</div>
+                    <div class="course-block-lable-3">3 - 12 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./cefr.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">Modul <sup>1</sup> , Modul <sup>2</sup> , Modul <sup>3</sup></div>
+                    <img src="https://th.bing.com/th/id/R.ae29a3f2f842f9668bb3d93739a591e1?rik=LK4%2bkExivsrpQA&pid=ImgRaw&r=0" alt="">
+                </div>
+
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">TKT</div>
+                    <div class="course-block-lable-2">O'qituvchilar uchun Teaching Knowledge Test tayyorlov kursi</div>
+                    <div class="course-block-lable-3">1 - 3 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./tkt.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">Boshlang'ich , O'rta , Yuqori</div>
+                    <img src="./static/img/tech/1.jpg" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">Multilevel</div>
+                    <div class="course-block-lable-2">Bir xil guruhdagi turli darajadagi talabalar uchun moslashtirilgan kurslar.</div>
+                    <div class="course-block-lable-3">1 - 3 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./multilevel.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">Boshlang'ich , O'rta , Yuqori</div>
+                    <img src="https://th.bing.com/th/id/OIP.zF1D1-qUdCNPvu72l_7ftQHaEK?rs=1&pid=ImgDetMain" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">Rus tili</div>
+                    <div class="course-block-lable-2">Rus tilini turli darajalarda o'rganish uchun kurslar.</div>
+                    <div class="course-block-lable-3">3 - 12 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./rustili.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">Boshlang'ich, O'rta, Yuqori </div>
+                    <img src="https://th.bing.com/th/id/OIP.cUhevCy5xjwVhm5OwSqwjAHaEK?rs=1&pid=ImgDetMain" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">TOPIK asosidagi Koreys tili kurslari</div>
+                    <div class="course-block-lable-2">Koreys tilini bilish darajasini aniqlash testi (TOPIK) uchun tayyorgarlik kurslari.</div>
+                    <div class="course-block-lable-3">3 - 12 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./topic.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">0 dan advancedgacha</div>
+                    <img src="./static/img/kurslar/matem.jpg" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">Matematika</div>
+                    <div class="course-block-lable-2">Boshlang‘ichdan to 11 sinf algerbagacha</div>
+                    <div class="course-block-lable-3">3 - 24 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./matem.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">Aptis</div>
+                    <img src="./static/img/kurslar/aptis.png" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">Aptis</div>
+                    <div class="course-block-lable-2">APTIS - bu tashkilotlar uchun moslashtirilgan va ishonchli ingliz tili baholash vositasi bo'lib, u British Council ekspertlari tomonidan ishlab chiqilgan.</div>
+                    <div class="course-block-lable-3">1-6 oy</div>
+                    <div class="course-block-button">
+                        <a href="./aptis.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="course-block-1">
+                <div class="course-block-1-img">
+                    <div class="img-lable">O'rta , Yuqori</div>
+                    <img src="./static/img/kurslar/prezident-maktabi.jpg" alt="">
+                </div>
+                <div class="course-block-lable">
+                    <div class="course-block-lable-1">Prezident Maktabiga Tayyorlov</div>
+                    <div class="course-block-lable-2">Yuqori darajadagi bilim va ko‘nikmalarni rivojlantirish.</div>
+                    <div class="course-block-lable-3">1 - 6 oygacha</div>
+                    <div class="course-block-button">
+                        <a href="./prezident.html">Ko'proq malumot</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="course-bottom-button">
+            <a href="./course.html">Barcha Kurslar</a>
+         </div>
+     </div>
+     <div class="testimonials">
+        <div class="testimonials-lable">
+            <div class="testimonials-lable-1">Izohlar / Fikrlar</div>
+            <div class="testimonials-lable-2">Talabalarimiz nima deydi?</div>
+        </div>
+        <div class="tr-block-in swiper">
+            <div class="testimonials-in  swiper-wrapper">
+                <div class=" swiper-slide">
+                    <div class="testimonials-in-1">
+                        <div class="testimonials-lable-1-in">
+                            Bu kursga yozilganimdan juda xursandman. Ingliz tilini endi erkin gaplashyapman. Ko‘p amaliy mashg‘ulotlar bo‘lishi menga juda yoqdi."
+                            — Shahboz, 16 yosh
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-in-1 swiper-slide">
+                    <div class="testimonials-in-1">
+                        <div class="testimonials-lable-1-in">
+                            "Avval ingliz tilida gapirolmaydim. Endi esa ishonch bilan so‘zlay olaman. O‘qituvchilarning yondashuvi ajoyib!"
+                            — Dilnoza, 18 yosh
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-in-1 swiper-slide">
+                    <div class="testimonials-in-1">
+                        <div class="testimonials-lable-1-in">
+                            "Darslar juda tushunarli va qiziqarli o‘tadi. Har bir mavzuni mukammal tushuntirib berishadi. O‘qituvchilar har doim yordam berishga tayyor!"
+                            — Zilola, 19 yosh
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-prev">
+                <img src="./static/img/testimonials/prav.png" alt="">
+            </div>
+            <div class="swiper-button-next">
+                <img src="./static/img/testimonials/next.png" alt="">
+            </div>
+        </div>
+     </div>
+     <div id="service" class="service">
+        <div class="service-lable">
+            <div class="service-lable-1">Bizning Natijalar</div>
+        </div>
+        <div class="swiper thirdSwiper" style="width: 100%; margin-top: 50px;">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+            <div class="result-blog-1">
+            <div class="result-blog-1-img">
+                <img src="./static/img/result/1.jpg" alt="">
+            </div>
+            <div class="result-blog-1-lable">
+                <div class="result-blog-1-lable-num">1</div>
+                <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+                <div class="result-blog-1-lable-2">Listening: 8.5</div>
+                <div class="result-blog-1-lable-3">Reading: 8</div>
+                <div class="result-blog-1-lable-4">Writing: 6.5</div>
+                <div class="result-blog-1-lable-5">Speaking: 6</div>
+                <a href="./login.html">Darsga yozilish</a>
+            </div>
+        </div>
+        <div class="result-blog-1">
+            <div class="result-blog-1-img">
+                <img src="./static/img/result/2.jpg" alt="">
+            </div>
+            <div class="result-blog-1-lable">
+                <div class="result-blog-1-lable-num">2</div>
+                <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+                <div class="result-blog-1-lable-2">Listening: 8.5</div>
+                <div class="result-blog-1-lable-3">Reading: 8</div>
+                <div class="result-blog-1-lable-4">Writing: 6.5</div>
+                <div class="result-blog-1-lable-5">Speaking: 6</div>
+                <a href="./login.html">Darsga yozilish</a>
+            </div>
+        </div>
+  </div>              <div class="swiper-slide">
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/2.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">2</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/3.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">3</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+</div>              <div class="swiper-slide">
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/3.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">3</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/4.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">4</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+</div>          
+    <div class="swiper-slide">
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/4.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">4</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/5.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">5</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+</div>
+<div class="swiper-slide">
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/5.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">5</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/6.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">6</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+</div>
+<div class="swiper-slide">
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/6.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">6</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+    <div class="result-blog-1">
+        <div class="result-blog-1-img">
+            <img src="./static/img/result/7.jpg" alt="">
+        </div>
+        <div class="result-blog-1-lable">
+            <div class="result-blog-1-lable-num">7</div>
+            <div class="result-blog-1-lable-1">G'aybullayev Sevinchbek</div>
+            <div class="result-blog-1-lable-2">Listening: 8.5</div>
+            <div class="result-blog-1-lable-3">Reading: 8</div>
+            <div class="result-blog-1-lable-4">Writing: 6.5</div>
+            <div class="result-blog-1-lable-5">Speaking: 6</div>
+            <a href="./login.html">Darsga yozilish</a>
+        </div>
+    </div>
+</div>
+            </div>
+            <div class="swiper-button-next">
+                <img src="./static/img/testimonials/left.png" alt="">
+            </div>
+            <div class="swiper-button-prev">
+                <img src="./static/img/testimonials/right.png" alt="">
+            </div>
+            <div class="swiper-pagination"></div>
+            <!-- Optional navigation -->
+          </div>
+        <div class="service-bottom">
+            <div class="service-botton-lable">
+                <div class="service-bottom-lable-1">O'zingiz qiziqan <br> tilni tanlang</div>
+                <div class="service-bottom-lable-2">Sizni qiziqtirgan kurs haqida ma’lumot qoldiring – biz aloqaga chiqamiz.               </div>
+            </div>
+            <div class="service-bottom-input">
+                <form action="">
+                    <input name="Uncername" type="text" required placeholder="Name">
+                    <input name="Email" type="Email" required placeholder="Email">
+                    <div class="input-3">
+                        <select id="curses" onclick="tanla()">
+                            <option value="Variant 0">Kursni tanlang</option>
+                            <option value="Variant 1">GENERAL ENGLISH</option>
+                            <option value="Variant 2">IELTS</option>
+                            <option value="Variant 3">CEFR</option>
+                            <option value="Variant 4">TKT</option>
+                            <option value="Variant 5">Multilevel</option>
+                            <option value="Variant 6">Rus Tili</option>
+                            <option value="Variant 7">TOPIK asosidagi Koreys tili kurslari</option>
+                            <option value="Variant 8">Matematika</option>
+                            <option value="Variant 9">Aptis</option>
+                            <option value="Variant 10">Prezident Maktabiga Tayyorlov</option>
+                        </select>
+                        <input id="selectedLanguage" style="width: 0;height: 0; overflow: hidden; opacity:0;"  type="text" name="push">
+                    </div>
+                    <input style="color: #fff; font-size: 20px;" value="Submit" class="submitFOrm" type="submit">
+                </form>
+            </div>
+        </div>
+     </div>
+     <div class="futer">
+        <div class="futer-block">
+            <div class="futer-block-1">
+                <div class="futer-block-1-blog-1">
+                    <div class="futer-block-1-blog-1-img">
+                        <a href="https://aziz-mardonqulov-web.netlify.app/">
+                            <img src="./static/img/futer/1.png" alt="">
+                        </a>
+                    </div>
+                    <div class="futer-block-1-blog-1-lable">
+                        Siz uchun eng  yaxshi <br> kursni topamiz
+                    </div>
+                    <div class="futer-block-1-blog-1-button">
+                        <a href="https://aziz-mardonqulov-web.netlify.app/">Aloqa uchun</a>
+                    </div>
+                </div>
+                <div class="futer-block-1-blog-2">
+                    <div class="futer-nav">
+                        <ul>
+                            <li><a href="#">Asosiy</a></li>
+                            <li><a href="./course.html">Kurslar</a></li>
+                            <li><a href="#natijalar">Natijalar</a></li>
+                            <li><a href="#tech">Biz Haqimizda</a></li>
+                            <li><a href="#service">Tadbirlar</a></li>
+                            <li><a href="#imtihon">Imtihonlar</a></li>
+                        </ul>
+                    </div>
+                    <div class="futer-block-1-blog-2-input">
+                        <div class="futer-lable-1">Yangiliklarimizga obuna bo‘ling</div>
+                        <div class="futer-1-input">
+                            <input name="Email" type="Email" required placeholder="Email"> <a href="https://t.me/TEMURBEK_SCHOOL">Obuna bo‘lish</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="futer-block-2">
+                <div class="futer-block-2-lable-1">
+                    © Bu ta’limiy veb-sayt <a href="https://t.me/Shakhobov_Temurbek">Temurbek uztozga</a>  tegishli
+                </div>
+            </div>
+        </div>
+     </div>
+    <!-- loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader-img">
+            <img width="200px" src="./static/temur_school_logo" alt="">
+        </div>
+        <div class="loader"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./app.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+            loop: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+        const swiper2 = new Swiper(".secondSwiper", {
+        direction: "vertical",
+        loop: true,
+        mousewheel: true,
+        speed: 800,
+    });
+
+        const swiper3 = new Swiper(".thirdSwiper", {
+            direction: "horizontal",
+            loop: true,
+            });
+    </script>
+    
+</body>
+</html>

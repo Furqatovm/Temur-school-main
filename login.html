@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurslar</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="./static/kurs.css">
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./about.html">
+    <link rel="stylesheet" href="./natijalar.html">
+    <link rel="stylesheet" href="./tadbirlar.html">
+    <link rel="stylesheet" href="./imtihon.html">
+    <link rel="stylesheet" href="./course.html">
+</head>
+<body>
+    <div class="hader">
+        <div class="navbar" style="background-color: #fff;">
+            <div class="navbar-logo">
+                <a href="https://temurbek-school.vercel.app/"><img width="100px" style="border-radius: 50%;" src="./static/img/navbar/navbar-logo.png" alt=""></a>
+            </div>
+            <div class="navbar-centr">
+                <ul>
+                    <li><a href="index.html">Asosiy</a></li>
+                    <li><a href="./course.html">Kurslar</a></li>
+                    <li><a href="./natijalar.html">Natijalar</a></li>
+                    <li><a href="./about.html">Biz Haqimizda</a></li>
+                    <li><a href="./tadbirlar.html">Tadbirlar</a></li>
+                    <li><a href="./imtihon.html">Imtihonlar</a></li>
+                </ul>
+            </div>
+            <div class="navbar-left">
+                <ul>
+                    <li><a href="/test">Tests</a></li>
+                    <div id="bars" class="bars">
+                        <span></span>
+                    </div>
+                    <li><a href="/log-out">Darsga Yozilish</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="medioNavbar" class="medio-navbar">
+            <div class="navbar-logo">
+                <img width="150px" src="./static/temur_school_logo" alt="">
+            </div>
+            <div class="navbar-centr">
+                <ul>
+                    <li><a href="index.html">Asosiy</a></li>
+                    <li><a href="./course.html">Kurslar</a></li>
+                    <li><a href="./natijalar.html">Natijalar</a></li>
+                    <li><a href="./about.html">Biz Haqimizda</a></li>
+                    <li><a href="./tadbirlar.html">Tadbirlar</a></li>
+                    <li><a href="./imtihon.html">Imtihonlar</a></li>
+                </ul>
+            </div>
+            <div class="navbar-left">
+                <ul>
+                    <li><a href="/test">Testlar</a></li>
+                    <li><a href="">Darsga Yozilish</a></li>
+                    <li id="close">X</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+<!-- Content -->
+
+<div class="wrapper-form" id="courseForm">
+    <form method="POST" class="form" onsubmit="submitForm(event)">
+        <h1 class="login-sarlavha">Darsga Yozilish</h1>
+        <label for="name" class="label">Ismingiz</label>
+        <input type="text" name="name" placeholder="Ismingizni kiriting" class="input" required autocomplete="off">
+
+        <label for="surname" class="label">Familyangiz</label>
+        <input type="text" name="surname" placeholder="Familyangizni kiriting" autocomplete="off" required class="input">
+
+        <label for="phone" class="label">Telefon raqamingiz</label>
+        <input type="text" class="input" placeholder="+998901234050" required autocomplete="off" name="phone">
+
+        <label for="choice" class="label">Kursni tanlang</label>
+        <select id="curses" onclick="tanla()">
+            <option value="Variant 0">Kursni tanlang</option>
+            <option value="Variant 1">GENERAL ENGLISH</option>
+            <option value="Variant 2">IELTS</option>
+            <option value="Variant 3">CEFR</option>
+            <option value="Variant 4">TKT</option>
+            <option value="Variant 5">Multilevel</option>
+            <option value="Variant 6">Rus Tili</option>
+            <option value="Variant 7">TOPIK asosidagi Koreys tili kurslari</option>
+            <option value="Variant 8">Matematika</option>
+            <option value="Variant 9">Aptis</option>
+            <option value="Variant 10">Prezident Maktabiga Tayyorlov</option>
+        </select>
+
+        <input type="submit" class="input signup" value="Jo'natish" id="sendd" onclick="addEventListener('click', function(){
+            this.style.backgroundColor ='red';
+            this.style.animationDuration ='0';
+        })">
+    </form>
+</div>
+
+
+
+
+
+
+    
+
+
+<!-- footer -->
+    <div class="futer">
+        <div class="futer-block">
+            <div class="futer-block-1">
+                <div class="futer-block-1-blog-1">
+                    <div class="futer-block-1-blog-1-img">
+                        <a href="https://aziz-mardonqulov-web.netlify.app/">
+                            <img src="./static/img/futer/1.png" alt="">
+                        </a>
+                    </div>
+                    <div class="futer-block-1-blog-1-lable">
+                        Let’s Find Best <br> Course For You
+                    </div>
+                    <div class="futer-block-1-blog-1-button">
+                        <a href="https://t.me/Shakhobov_Temurbek">Contact Us</a>
+                    </div>
+                </div>
+                <div class="futer-block-1-blog-2">
+                    <div class="futer-nav">
+                        <ul>
+                            <li><a href="index.html">Asosiy</a></li>
+                            <li><a href="./course.html">Kurslar</a></li>
+                            <li><a href="#">Natijalar</a></li>
+                            <li><a href="./about.html">Biz Haqimizda</a></li>
+                            <li><a href="./tadbirlar.html">Tadbirlar</a></li>
+                            <li><a href="./imtihon.html">Imtihonlar</a></li>
+                        </ul>
+                    </div>
+                    <div class="futer-block-1-blog-2-input">
+                        <div class="futer-lable-1">Subscribe to our newsletter</div>
+                        <div class="futer-1-input">
+                            <input name="Email" type="Email" required placeholder="Email" autocomplete="off"> <a href="https://t.me/TEMURBEK_SCHOOL">Subscribe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="futer-block-2">
+                <div class="futer-block-2-lable-1">
+                    <p>© All rights copy reserved <sup><a href="https://aziz-mardonqulov-web.netlify.app">Coder</a></sup></p>
+                </div>
+            </div>
+        </div>
+     </div>
+
+
+     <script src="./app.js">
+        window.addEventListener("DOMContentLoaded", () => {
+    const urlParams = new URLSearchParams(window.location.search);
+
+    const name = urlParams.get("name");
+    const surname = urlParams.get("surname");
+    const phone = urlParams.get("phone");
+    const choice = urlParams.get("choice");
+
+    if (name) document.querySelector('input[name="name"]').value = name;
+    if (surname) document.querySelector('input[name="surname"]').value = surname;
+    if (phone) document.querySelector('input[name="phone"]').value = phone;
+    if (choice) document.querySelector('select[name="choice"]').value = choice;
+  });
+     </script>
+</body>
+</html>
